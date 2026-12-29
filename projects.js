@@ -25,7 +25,7 @@ window.PROJECTS = [
     id: "gap-board",
     live: true,
     image: "gap-board.jpg",
-    alt: "The Gap Board page with sample prices, ranking games by the gap between Polymarket and Vegas odds",
+    alt: "The Gap Board page with sample prices, listing games by start time with the gap between Polymarket and Vegas odds",
     title: "Gap Board",
     line: "Compares Polymarket prices with Vegas odds for NFL and NBA games and rates each gap out of five stars.",
     problem: "Polymarket and sportsbooks both put a price on the same game. I wanted a quick way to see when they disagree, and whether the gap is still there after fees.",
