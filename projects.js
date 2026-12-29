@@ -37,7 +37,7 @@ window.PROJECTS = [
       "Give zero stars when a gap fails a check, even if that leaves no good picks that day",
       "Run on free data, updated several times a day"
     ],
-    learned: "",
+    learned: "I expected to find lots of gaps between Polymarket and Vegas. But Vegas odds have the sportsbook's cut built in, and once I took that out, the two mostly agreed. At launch, not one gap was big enough to earn a star. It's the same challenge as picking stocks: the price already reflects what most people know, so the real work is figuring out what it assumes and having a good reason to disagree.",
     built: "I built it with Claude. It takes the sportsbooks' cut out of their odds, finds the middle price, then compares it with Polymarket after the fee. GitHub updates the odds on a schedule.",
     link: "https://donatogiuseppi.github.io/gap-board/",
     linkText: "Open Gap Board"
