@@ -42,7 +42,7 @@ h1 span{display:block;overflow:clip;padding:.16em .06em .24em;margin:-.16em -.06
 @media(max-width:560px){nav{gap:0 18px;justify-content:flex-start}nav a:first-child{display:none}}
 </style>
 <header id="hero" class="band"><canvas id="wave" aria-hidden="true"></canvas>
-<nav aria-label="Main"><a href="#top">Donato Giuseppi</a><a href="#portfolio" id="pl" hidden>AI portfolio</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#top">Donato Giuseppi</a><a href="#portfolio" id="pl" hidden>Things I've built</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <div id="intro"><h1 id="nm" aria-label="Donato Giuseppi"><span>Donato</span><span>Giuseppi</span></h1><div id="say"><p>Finance and accounting student at Boston College, headed for investment banking. I build tools for problems I run into.</p><div><a class="btn" id="pb" href="#work">See where I've worked</a><a class="btn" href="#contact">Contact me</a></div></div></div>
 </header>
 
@@ -54,7 +54,7 @@ h1 span{display:block;overflow:clip;padding:.16em .06em .24em;margin:-.16em -.06
 .pic{overflow:hidden;aspect-ratio:16/10;border:1px solid var(--line);border-radius:6px;box-shadow:0 18px 44px -18px #1b2a3a59}.pic picture{display:block;will-change:transform}.pic img{display:block;width:100%}
 @media(max-width:760px){.pj,.pj:nth-child(even){grid-template-columns:minmax(0,1fr)}.pj:nth-child(even) .pic{order:0}}
 </style>
-<section id="portfolio" class="band" hidden><h2 class="mv">My AI Portfolio</h2><p class="lead mv">Tools I designed and built with Claude.</p><div id="list"></div></section>
+<section id="portfolio" class="band" hidden><h2 class="mv">Things I've Built</h2><p class="lead mv">Tools I designed and built with Claude.</p><div id="list"></div></section>
 
 <style>
 #portfolio:not([hidden])~#work{background:var(--hero);color:var(--heroink)}#about{border-top:1px solid var(--line)}#jobs{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0}
@@ -100,12 +100,12 @@ h1 span{display:block;overflow:clip;padding:.16em .06em .24em;margin:-.16em -.06
 const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),P=window.PROJECTS||[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pic=p=>p.image?`<div class="pic"><picture>${p.imageDark?`<source srcset="${esc(p.imageDark)}" media="(prefers-color-scheme:dark)">`:''}<img src="${esc(p.image)}" alt="${esc(p.alt)}"></picture></div>`:'';
 $('list').innerHTML=P.map(p=>`<article class="pj mv">${pic(p)}<div><h3>${esc(p.title)}</h3><p>${esc(p.line)}</p>${p.live?`<a class="go" href="#${esc(p.id)}">Read about ${esc(p.title)}</a>`:'<span class="soon">Write-up coming soon</span>'}</div></article>`).join('');
-if(P.length){$('portfolio').hidden=$('pl').hidden=false;$('pb').href='#portfolio';$('pb').textContent='See my AI portfolio'}
+if(P.length){$('portfolio').hidden=$('pl').hidden=false;$('pb').href='#portfolio';$('pb').textContent="See things I've built"}
 // Project pages
 const row=(h,b)=>b?`<div class="d"><h3>${h}</h3><div>${b}</div></div>`:'',para=t=>t?`<p>${esc(t)}</p>`:'';
 function route(jump){const id=location.hash.slice(1),p=P.find(p=>p.live&&p.id===id);$('detail').hidden=!p;$('home').hidden=$('intro').hidden=!!p;
  document.title=p?p.title+', Donato Giuseppi':'Donato Giuseppi';
- if(p){$('detail').innerHTML=`<a href="#portfolio">My AI Portfolio</a><h2>${esc(p.title)}</h2><p class="lead">${esc(p.line)}</p>${p.link?`<a class="btn" href="${esc(p.link)}">${esc(p.linkText||'Open it')}</a>`:''}${pic(p)}`+row('The problem',para(p.problem))+row('What I decided',p.choices?.length?'<ul>'+p.choices.map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':'')+row('What I learned',para(p.learned))+row('How I built it',para(p.built));scrollTo({top:0,behavior:'instant'})}
+ if(p){$('detail').innerHTML=`<a href="#portfolio">Things I've Built</a><h2>${esc(p.title)}</h2><p class="lead">${esc(p.line)}</p>${p.link?`<a class="btn" href="${esc(p.link)}">${esc(p.linkText||'Open it')}</a>`:''}${pic(p)}`+row('The problem',para(p.problem))+row('What I decided',p.choices?.length?'<ul>'+p.choices.map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':'')+row('What I learned',para(p.learned))+row('How I built it',para(p.built));scrollTo({top:0,behavior:'instant'})}
  else if(jump){if(id==='top')scrollTo(0,0);else if(id)$(id)?.scrollIntoView()}}
 addEventListener('hashchange',()=>route(true));route(!!location.hash);
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText('donato.giuseppi.2@bc.edu');$('copy').textContent='Copied'}catch(e){$('copy').textContent='Select the address to copy'}};

@@ -1,5 +1,5 @@
-/* YOUR AI PORTFOLIO
-   The "My AI Portfolio" section shows whatever is in this list and hides when it is empty.
+/* THINGS I'VE BUILT
+   The "Things I've Built" section shows whatever is in this list and hides when it is empty.
 
    To add one, upload a tall screenshot to the same place as this file, then copy this
    block between the [ and ] and fill it in. Put a comma between projects.
