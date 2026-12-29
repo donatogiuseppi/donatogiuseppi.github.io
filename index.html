@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-color="slate" data-font="serif">
+<!-- TO CHANGE THE LOOK, edit the two words in the line above.
+     data-color: slate, stone or dusk
+     data-font:  serif, clean or wide -->
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donato Giuseppi</title>
+<meta name="claude:search" content="Personal portfolio website for Donato Giuseppi, a Boston College finance student. Visitors see where he has worked, his background, his activities and his contact details. Soft slate blue and gray, serif headings, flowing lines in the header. Also a personal site or online resume.">
+<meta name="description" content="Donato Giuseppi, Boston College Carroll School of Management. Experience, background and contact.">
+<style>
+@font-face{font-family:Newsreader;src:url(newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Hanken;src:url(hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f8f9,#171c22);--ink:light-dark(#25303b,#e3e8ec);--mute:light-dark(#596571,#a3aeb8);--line:light-dark(#d3dae0,#343f4a);--acc:light-dark(#3c5c78,#a3c0d8);
+--hero:light-dark(#d9e1e7,#212b35);--heroink:var(--ink);--wave:light-dark(#8199ad,#53697d);--panel:light-dark(#36485a,#10151a);--panelink:#edf1f4;
+--head:Newsreader,Georgia,serif;--hw:500;--hs:100%;--ht:-.025em}
+[data-color=stone]{--bg:light-dark(#f8f8f7,#1b1a18);--ink:light-dark(#2e2d2a,#e9e7e2);--mute:light-dark(#66635d,#b0aca4);--line:light-dark(#dbd9d4,#3d3b37);--acc:light-dark(#5c5747,#cfc7b0);--hero:light-dark(#deddd9,#282724);--wave:light-dark(#9a968c,#67635a);--panel:light-dark(#45433e,#121110)}
+[data-color=dusk]{--hero:light-dark(#40566b,#26333f);--heroink:#eef2f5;--wave:light-dark(#93aabd,#587085);--panel:light-dark(#2b3947,#10151a)}
+[data-font=clean]{--head:Hanken,system-ui,sans-serif;--hw:600;--ht:-.035em}
+[data-font=wide]{--head:Archivo,system-ui,sans-serif;--hw:650;--hs:116%;--ht:-.035em}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hanken,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:var(--hw);font-stretch:var(--hs);line-height:1.06;letter-spacing:var(--ht);margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.2vw,64px)}h3{font-size:clamp(25px,2.6vw,33px)}p{margin:0;max-width:60ch}a{color:var(--acc);text-underline-offset:4px}
+.band{padding:clamp(56px,8vw,112px) max(20px,calc((100vw - 1200px)/2),4vw)}.lead{font-size:19px;color:var(--mute);margin-top:12px}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;background:none;border-radius:3px;transition:background .2s,color .2s}
+.rv{opacity:0;transform:translateY(30px)}.rv.in{opacity:1;transform:none;transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<style>
+#hero{position:relative;background:var(--hero);color:var(--heroink);padding-block:0 clamp(40px,5vw,72px)}#hero>*{position:relative}#wave{position:absolute!important;inset:0;width:100%;height:100%}
+nav{display:flex;flex-wrap:wrap;gap:0 30px;justify-content:flex-end;padding-block:18px}nav a{color:inherit;text-decoration:none;font-weight:500;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}nav a:first-child{margin-right:auto;font-weight:600}
+h1{font-size:clamp(60px,13vw,176px);line-height:.92;margin-top:clamp(36px,6vw,88px);letter-spacing:-.04em}
+h1 span{display:block;overflow:clip;padding:.16em .06em .24em;margin:-.16em -.06em -.24em}h1 i{display:inline-block;font-style:normal;animation:up .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*35ms)}@keyframes up{from{transform:translateY(135%)}}
+#say{display:flex;flex-wrap:wrap;gap:26px 56px;align-items:end;justify-content:space-between;margin-top:clamp(28px,4vw,52px)}#say p{font-size:clamp(19px,1.9vw,24px);line-height:1.45;max-width:38ch}
+#say div{display:flex;flex-wrap:wrap;gap:12px}#say a{color:inherit}#say a:first-child{background:var(--heroink);border-color:var(--heroink);color:var(--hero)}#say a+a:hover{background:var(--heroink);color:var(--hero)}
+@media(max-width:560px){nav{gap:0 18px;justify-content:flex-start}nav a:first-child{display:none}}
+</style>
+<header id="hero" class="band"><canvas id="wave" aria-hidden="true"></canvas>
+<nav aria-label="Main"><a href="#top">Donato Giuseppi</a><a href="#portfolio" id="pl" hidden>AI portfolio</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div id="intro"><h1 id="nm" aria-label="Donato Giuseppi"><span>Donato</span><span>Giuseppi</span></h1><div id="say"><p>Finance and accounting student at Boston College, headed for investment banking. I build tools for problems I run into.</p><div><a class="btn" id="pb" href="#work">See where I've worked</a><a class="btn" href="#contact">Contact me</a></div></div></div>
+</header>
+
+<main id="home">
+<style>
+#list{display:grid;gap:clamp(56px,8vw,110px);margin-top:clamp(32px,4vw,56px)}
+.pj{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:20px clamp(28px,4vw,60px);align-items:center}.pj:nth-child(even){grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.pj:nth-child(even) .pic{order:2}
+.pj p{color:var(--mute);margin-top:12px}.pj .soon{display:block;font-size:15px;font-weight:600;color:var(--mute);margin-top:16px}.pj .go{font-weight:600;min-height:44px;display:inline-flex;align-items:center;margin-top:8px}
+.pic{overflow:hidden;aspect-ratio:16/10;border:1px solid var(--line);border-radius:6px;box-shadow:0 18px 44px -18px #1b2a3a59}.pic img{display:block;width:100%;will-change:transform}
+@media(max-width:760px){.pj,.pj:nth-child(even){grid-template-columns:minmax(0,1fr)}.pj:nth-child(even) .pic{order:0}}
+</style>
+<section id="portfolio" class="band" hidden><h2 class="mv">My AI Portfolio</h2><p class="lead mv">Tools I designed and built with Claude.</p><div id="list"></div></section>
+
+<style>
+#portfolio:not([hidden])~#work{background:var(--hero);color:var(--heroink)}#about{border-top:1px solid var(--line)}#jobs{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0}
+#jobs li{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr) 170px;gap:4px 32px;align-items:baseline;padding:24px 0;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}#jobs i{font-style:normal;font-size:15px;white-space:nowrap}@media(min-width:761px){#jobs i{text-align:right}}
+@media(max-width:760px){#jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="band"><h2 class="mv">Where I've worked</h2><ul id="jobs">
+<li class="mv"><h3>Grant N. Robinson Equity Research</h3><p>Investment research intern. I study public companies for the firm's equity research.</p><i>Oct 2026 to now</i></li>
+<li class="mv"><h3>Westchester Ice Hockey Officials Association</h3><p>Certified USA Hockey referee, working weekly games.</p><i>Oct 2024 to now</i></li>
+<li class="mv"><h3>Westchester Country Club</h3><p>Caddy for members and guests.</p><i>Summer 2026</i></li>
+<li class="mv"><h3>1Community</h3><p>Founder. I started a company that matched local teens with families who needed babysitting, tutoring, sports training and other help. Our 21 teens finished 162 jobs.</p><i>July 2024 to June 2026</i></li></ul></section>
+
+<style>
+#about .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 88px}#about .t p{margin-top:18px}#about .t p:first-of-type{font-size:21px;line-height:1.5;margin-top:26px}
+#about h3{margin-bottom:14px}#bc{list-style:none;margin:0;padding:0}#bc li{padding:16px 0;border-top:1px solid var(--line)}#bc b{display:block;font-weight:600}#bc span{color:var(--mute);font-size:16px}
+@media(max-width:760px){#about .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><div class="g"><div class="t mv"><h2>About me</h2>
+<p>When I look at a company, I start with what keeps its customers coming back. I like knowing a business well enough to defend my view of it.</p>
+<p>I grew up in Pelham, New York, just outside the city, and went to Fordham Prep in the Bronx. There I captained the varsity hockey team and the speech and debate team, which grew from 8 members to 37.</p>
+<p>Outside of school I play golf and basketball, and have taught myself more than 20 songs on guitar.</p></div>
+<div class="mv"><h3>At Boston College</h3><ul id="bc">
+<li><b>Venture Capital and Private Equity Club</b><span>Research analyst covering technology and software</span></li>
+<li><b>Fintech of Boston College</b><span>Research analyst covering payments, lending and financial technology</span></li>
+<li><b>Scholars of Finance</b><span>Leadership Development Program</span></li>
+<li><b>Certifications</b><span>Bloomberg Market Concepts, and Applied Intermediate Skills in Microsoft Excel</span></li></ul></div></div></section>
+</main>
+
+<style>
+#detail>h2{margin-top:14px}#detail>.btn{margin-top:24px}#detail .pic{margin:36px 0 44px}#detail .d{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}#detail ul{margin:0;padding-left:20px;max-width:60ch}#detail li+li{margin-top:8px}
+@media(max-width:700px){#detail .d{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="detail" class="band" hidden></main>
+
+<style>
+#contact{background:var(--panel);color:var(--panelink)}#contact a{color:inherit;overflow-wrap:anywhere}#contact .m{display:inline-block;margin-top:22px;font:var(--hw) clamp(21px,3.4vw,40px)/1.2 var(--head);font-stretch:var(--hs);text-decoration-thickness:1px}
+#contact .r{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}#contact .r>*{color:inherit}#contact .r>:hover{background:var(--panelink);color:var(--panel)}
+</style>
+<footer id="contact" class="band"><h2>Get in touch</h2><a class="m" href="mailto:donato.giuseppi.2@bc.edu">donato.giuseppi.2@bc.edu</a><div class="r"><button id="copy" class="btn">Copy email</button><a class="btn" href="https://www.linkedin.com/in/donato-giuseppi">LinkedIn</a></div></footer>
+
+<script src="projects.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),P=window.PROJECTS||[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pic=p=>p.image?`<div class="pic"><img src="${esc(p.image)}" alt="${esc(p.alt)}"></div>`:'';
+$('list').innerHTML=P.map(p=>`<article class="pj mv">${pic(p)}<div><h3>${esc(p.title)}</h3><p>${esc(p.line)}</p>${p.live?`<a class="go" href="#${esc(p.id)}">Read about ${esc(p.title)}</a>`:'<span class="soon">Write-up coming soon</span>'}</div></article>`).join('');
+if(P.length){$('portfolio').hidden=$('pl').hidden=false;$('pb').href='#portfolio';$('pb').textContent='See my AI portfolio'}
+// Project pages
+const row=(h,b)=>b?`<div class="d"><h3>${h}</h3><div>${b}</div></div>`:'',para=t=>t?`<p>${esc(t)}</p>`:'';
+function route(jump){const id=location.hash.slice(1),p=P.find(p=>p.live&&p.id===id);$('detail').hidden=!p;$('home').hidden=$('intro').hidden=!!p;
+ document.title=p?p.title+', Donato Giuseppi':'Donato Giuseppi';
+ if(p){$('detail').innerHTML=`<a href="#portfolio">My AI Portfolio</a><h2>${esc(p.title)}</h2><p class="lead">${esc(p.line)}</p>${p.link?`<a class="btn" href="${esc(p.link)}">${esc(p.linkText||'Open it')}</a>`:''}${pic(p)}`+row('The problem',para(p.problem))+row('What I decided',p.choices?.length?'<ul>'+p.choices.map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':'')+row('What I learned',para(p.learned))+row('How I built it',para(p.built));scrollTo({top:0,behavior:'instant'})}
+ else if(jump){if(id==='top')scrollTo(0,0);else if(id)$(id)?.scrollIntoView()}}
+addEventListener('hashchange',()=>route(true));route(!!location.hash);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('donato.giuseppi.2@bc.edu');$('copy').textContent='Copied'}catch(e){$('copy').textContent='Select the address to copy'}};
+// Name rises in, letter by letter
+let k=0;all('#nm span').forEach(s=>s.innerHTML=[...s.textContent].map(c=>`<i aria-hidden="true" style="--i:${k++}">${c}</i>`).join(''));
+if(!still){
+ // Sections ease in
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{rootMargin:'0px 0px -8% 0px'});
+ all('.mv').forEach(e=>{e.classList.add('rv');io.observe(e)});
+ // Screenshots scroll inside their frames
+ const pan=()=>all('.pic').forEach(f=>{const r=f.getBoundingClientRect(),i=f.firstElementChild;if(!r.height||r.bottom<0||r.top>innerHeight)return;const q=Math.min(1,Math.max(0,(innerHeight*.3-r.top)/(innerHeight*.3+r.height*.6)));i.style.transform=`translateY(${-q*Math.max(0,i.offsetHeight-f.clientHeight)}px)`});
+ addEventListener('scroll',pan,{passive:true});pan();
+}
+// Header lines: they move on load and when you move or scroll, then settle
+const cv=$('wave'),cx=cv.getContext('2d');let t=2,en=still?0:1,on=false,mx=-999,my=0,W=0,H=0,col='';
+function size(){const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);cv.style.color='var(--wave)';col=getComputedStyle(cv).color;paint()}
+function paint(){if(!col)return;cx.clearRect(0,0,W,H);const g=cx.createLinearGradient(0,0,W,0);const c=a=>col.replace(/^rgb\((.*)\)$/,`rgba($1, ${a})`);g.addColorStop(0,c(0));g.addColorStop(.4,c(.18));g.addColorStop(1,c(.95));cx.strokeStyle=g;cx.lineWidth=1.1;
+ for(let j=0;j<20;j++){cx.beginPath();for(let x=0;x<=W+8;x+=8){const u=x/W,a=H*.13*u*u,y0=H*(.08+j*.046);let y=y0+a*(Math.sin(u*5+t+j*.16)+.6*Math.sin(u*9-t*.7+j*.24));const dx=(x-mx)/130,dy=(y0-my)/110;y+=26*Math.exp(-dx*dx-dy*dy)*(y0<my?-1:1);x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}}
+function loop(){t+=.012*en;en*=.992;paint();if(en>.03&&cv.getBoundingClientRect().bottom>0)requestAnimationFrame(loop);else on=false}
+function wake(e){if(still)return;en=Math.min(1,en+e);if(!on){on=true;requestAnimationFrame(loop)}}
+$('hero').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;wake(.06)});$('hero').addEventListener('pointerleave',()=>{mx=-999;wake(.1)});
+addEventListener('scroll',()=>wake(.05),{passive:true});const ro=new ResizeObserver(size);ro.observe(cv);matchMedia('(prefers-color-scheme:dark)').addEventListener('change',size);addEventListener('restyle',size);const mo=new MutationObserver(size);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});wake(1);
+}
+</script>
+</body></html>
