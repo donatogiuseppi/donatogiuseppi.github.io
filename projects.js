@@ -1,6 +1,5 @@
 /* YOUR AI PORTFOLIO
-   This list is empty for now, so the "My AI Portfolio" section stays hidden.
-   It shows up by itself, with its menu link, once there is a project between the [ and ].
+   The "My AI Portfolio" section shows whatever is in this list and hides when it is empty.
 
    To add one, upload a tall screenshot to the same place as this file, then copy this
    block between the [ and ] and fill it in. Put a comma between projects.
@@ -22,5 +21,23 @@
 */
 
 window.PROJECTS = [
-
+  {
+    id: "gap-board",
+    live: true,
+    image: "gap-board.jpg",
+    alt: "The Gap Board page with sample prices, ranking games by the gap between Polymarket and Vegas odds",
+    title: "Gap Board",
+    line: "Compares Polymarket prices with Vegas odds for NFL and NBA games and rates each gap out of five stars.",
+    problem: "Polymarket and sportsbooks both put a price on the same game. I wanted a quick way to see when they disagree, and whether the gap is still there after fees.",
+    choices: [
+      "Lead with a ranked board, so the best gap of the day is the first thing you see",
+      "Rate each gap with five plain checks that anyone can open and read",
+      "Give zero stars when a gap fails a check, even if that leaves no good picks that day",
+      "Run on free data, updated several times a day"
+    ],
+    learned: "",
+    built: "I built it with Claude. It takes the sportsbooks' cut out of their odds, finds the middle price, then compares it with Polymarket after the fee. GitHub updates the odds on a schedule.",
+    link: "https://donatogiuseppi.github.io/gap-board/",
+    linkText: "Open Gap Board"
+  }
 ];
