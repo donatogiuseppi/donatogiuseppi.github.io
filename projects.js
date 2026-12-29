@@ -8,6 +8,7 @@
     id: "my-project",            // lowercase letters and dashes only
     live: false,                 // true gives the project its own page
     image: "my-project.jpg",     // the screenshot's file name
+    imageDark: "",               // optional second screenshot for visitors in dark mode
     alt: "What the screenshot shows",
     title: "My project",
     line: "One sentence on what it does.",
@@ -25,6 +26,7 @@ window.PROJECTS = [
     id: "gap-board",
     live: true,
     image: "gap-board.jpg",
+    imageDark: "gap-board-dark.jpg",
     alt: "The Gap Board page with sample prices, listing games by start time with the gap between Polymarket and Vegas odds",
     title: "Gap Board",
     line: "Compares Polymarket prices with Vegas odds for NFL and NBA games and rates each gap out of five stars.",
