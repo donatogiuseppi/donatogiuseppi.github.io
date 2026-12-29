@@ -30,7 +30,7 @@ window.PROJECTS = [
     line: "Compares Polymarket prices with Vegas odds for NFL and NBA games and rates each gap out of five stars.",
     problem: "Polymarket and sportsbooks both put a price on the same game. I wanted a quick way to see when they disagree, and whether the gap is still there after fees.",
     choices: [
-      "Lead with a ranked board, so the best gap of the day is the first thing you see",
+      "List games by start time, and put the best gap of the day in the headline",
       "Rate each gap with five plain checks that anyone can open and read",
       "Give zero stars when a gap fails a check, even if that leaves no good picks that day",
       "Run on free data, updated several times a day"
